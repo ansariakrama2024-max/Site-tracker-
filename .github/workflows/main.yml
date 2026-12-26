@@ -1,0 +1,10 @@
+site-tracker/
+ ├── .github/
+ │    └── workflows/
+ │         └── deploy.yml
+ ├── public/
+ ├── index.html
+ ├── src.js
+ ├── style.css
+ ├── package.json
+ └── README.md
